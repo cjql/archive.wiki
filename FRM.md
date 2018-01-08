@@ -1,3 +1,6 @@
+1. FRM金融中英文词典精要版.pdf
+1. FRM金融词典（简单易懂比较好参考）.pdf
+----
 1. 01_FRM 二级 pdf版 分页文件Market Risk Measurement and Management.rar 
 1. 01_FRM 一级 Fundationas of Risk Managment.pdf 
 1. 02_FRM 二级 pdf版 分页文件 Credit Risk Measurement and Management.rar 
