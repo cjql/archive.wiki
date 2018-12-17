@@ -1,3 +1,29 @@
+2019年CFA一级二级三级考纲及解读
+链接：https://pan.baidu.com/s/1iQ82TAy-4ftSk-ifVZe6Zg 密码：kds8
+2019年CFA一级原版书教材
+链接：https://pan.baidu.com/s/1o71JywYscr4Xv03LRqk9Qw 
+提取码：2o4d 
+2019年CFA一级Notes+Quickshet
+链接：https://pan.baidu.com/s/1dOhyLNa9FuBcnJXX4pE7Qg 密码：2ryb
+
+2019年CFA一级二级三级考纲及解读
+链接：https://pan.baidu.com/s/1iQ82TAy-4ftSk-ifVZe6Zg 密码：kds8
+2019年CFA二级原版书教材
+链接：https://pan.baidu.com/s/13WBOvUKAkRyymHjmFeyg-A 密码：ccar
+2019年CFA二级Notes+Quickshet
+链接：https://pan.baidu.com/s/1ZRi4-XqdDSZw4G5n2r8YmQ 密码：rhej
+2019年CFA二级原版书课后题
+链接：https://pan.baidu.com/s/1aT1D5WAE2NGoxKOTHDfIEg 密码：wj0f 
+
+2019年CFA一级二级三级考纲及解读
+链接：https://pan.baidu.com/s/1iQ82TAy-4ftSk-ifVZe6Zg 密码：kds8
+2019年CFA三级原版书教材
+链接：https://pan.baidu.com/s/16DrNLEf4ymf_XFBiqDmNrw 密码：2k5z
+2019年CFA三级Notes+Quickshet
+链接：https://pan.baidu.com/s/1g8vyE8ZNrhXj-fOspbWyaw 密码：ei2q
+2019年CFA三级原版书课后题
+链接：https://pan.baidu.com/s/1svLEUsv1hEuHJucl00QEBw 密码：0hbn 
+----
 1. https://www.cfainstitute.org/programs/cfaprogram/charterholder/Pages/cfa_vs_mba.aspx How Does the CFA® Charter Compare to the MBA?
 1. CFA2018年原版书 https://pan.baidu.com/s/1nv7hPUD 密码avjc
 1. 2018年CFAnotes+教材网盘链接.pdf 
