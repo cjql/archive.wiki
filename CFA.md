@@ -1,3 +1,4 @@
+链接:https://pan.baidu.com/s/15llD7bE8F4co1mlr_Cl32A 提取码:310r
 ### 2019考纲相关
 日期|时间|文件大小（B）|文件名
 --|--|--|--
@@ -420,4 +421,3 @@
 1. 泽稷网校—一级固收生僻概念—Coco债.pdf 
 1. 泽稷网校—一级固收生僻知识点——general obligation bonds和revenue bonds.pdf 
 1. 泽稷网校—一级固收生僻知识点——Shelf registration.pdf 
-
