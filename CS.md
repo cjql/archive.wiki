@@ -1,4 +1,5 @@
-https://github.com/sindresorhus/awesome
+https://github.com/sindresorhus/awesome  
+https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books.md#python
 
 Name|Url
 --|--
