@@ -1,3 +1,5 @@
+https://github.com/sindresorhus/awesome
+
 Name|Url
 --|--
 thinkstats2|http://greenteapress.com/thinkstats2/html/index.html
