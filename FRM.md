@@ -7,7 +7,8 @@ FRM考试如何复习强化.pdf
 FRM案例详尽中文解析.pdf  
 FRM课程资料汇总.pdf  
 FRM一级数学与CFA数学对比.pdf  
-CFA和FRM的区别.pdf  
+CFA和FRM的区别.pdf 
+ＣＦＡ一级和ＦＲＭ一级区别.pdf    
 CFA和FRM证书对于找工作的帮助.pdf  
 1. FRM金融中英文词典精要版.pdf
 1. FRM金融词典（简单易懂比较好参考）.pdf
