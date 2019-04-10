@@ -1,3 +1,14 @@
+数学基础差，如何学CFA  FRM.pdf  
+如何看懂FRM一级成绩单.pdf  
+考完FRM以后能去何方.pdf  
+FRM复习备课全攻略.pdf  
+FRM考试如何复习强化.pdf  
+备考FRM，这些方法分享给你.pdf  
+FRM案例详尽中文解析.pdf  
+FRM课程资料汇总.pdf  
+FRM一级数学与CFA数学对比.pdf  
+CFA和FRM的区别.pdf  
+CFA和FRM证书对于找工作的帮助.pdf  
 1. FRM金融中英文词典精要版.pdf
 1. FRM金融词典（简单易懂比较好参考）.pdf
 ----
