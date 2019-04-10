@@ -1,11 +1,11 @@
 <!-- TOC -->
 
-- [official](#official)
+- [Official](#official)
 - [考点讲义](#考点讲义)
     - [2019](#2019)
     - [2017](#2017)
 - [考纲相关](#考纲相关)
-- [curriculum](#curriculum)
+- [Curriculum](#curriculum)
     - [2019](#2019-1)
     - [2018](#2018)
     - [2017](#2017-1)
@@ -14,7 +14,7 @@
     - [2018](#2018-1)
     - [2017](#2017-2)
     - [中文精读（2015）](#中文精读2015)
-- [EXAM](#exam)
+- [Exam](#Exam)
 - [Mock](#mock)
 - [报名相关](#报名相关)
     - [奖学金](#奖学金)
@@ -28,7 +28,7 @@
 - [做题](#做题)
 
 <!-- /TOC -->
-### official  
+### Official  
 https://www.cfainstitute.org/programs/cfaprogram/charterholder/Pages/cfa_vs_mba.aspx How Does the CFA® Charter Compare to the MBA?  
 CFA INSTITUTE CAREER GUIDE 2015-2016.pdf   
 ### 考点讲义  
@@ -102,7 +102,7 @@ CFA道德手册中文讲义.pdf
 2018年CFA一级考试大纲2018_L1_StudySessions_combined.pdf  
 独家：2018年CFA最新考纲变动对比分析出炉！考点删减新增较大？！.pdf  
 
-### curriculum  
+### Curriculum  
 #### 2019  
 内容|链接  
 --|--  
@@ -202,7 +202,7 @@ CFA+2018+-+Level+1+Schweser%27s+Quicksheet.pdf
 2015CFA一.级中文精读book3（Session 7-10）.pdf  
 2015CFA一.级中文精读book4（Session 11-14）.pdf  
 2015CFA一.级中文精读book5（Session 15-18）.pdf  
-### EXAM  
+### Exam 
 2018 Level I Mock Exam AM -Session.pdf  
 2018 Level I Mock Exam AM-Session (with Solutions).pdf  
 2018 Level I Mock Exam PM-Session (with Solutions).pdf  
